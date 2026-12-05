@@ -11,7 +11,7 @@ Fotobuch mit Upload aller Fahrer · **Kommentare + Emoji-Reaktionen** je Foto ·
 | Zweck | Lösung | Free-Tier |
 |---|---|---|
 | Frontend / PWA | Vite + React + TypeScript | – |
-| Karte | Leaflet + CARTO dark_all | gratis |
+| Karte | Leaflet + Esri Dark Gray Canvas | gratis, ohne Schlüssel |
 | Foto-Bytes | Cloudinary (unsigned upload) | 25 GB |
 | Daten (Soll-Ist, Fotos-Index, Kommentare, Standort) | Google Apps Script, **operationsbasiert mit LockService** | gratis, kein Pause |
 | Hosting | GitHub Pages + Actions | gratis |

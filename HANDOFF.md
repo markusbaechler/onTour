@@ -4,7 +4,7 @@ Auftrag für **Claude Code**. Ziel: **minimale Produktionszeit.** Startpunkt = d
 
 ## Entscheidungen (fix – keine Alternativen prüfen)
 
-- Frontend: Vite + React + TypeScript, PWA (`vite-plugin-pwa`). Karte: Leaflet + CARTO `dark_all`.
+- Frontend: Vite + React + TypeScript, PWA (`vite-plugin-pwa`). Karte: Leaflet + Esri Dark Gray Canvas (schlüssellos).
 - Fotos → **Cloudinary** unsigned upload. Daten → **Google Apps Script**, operationsbasiert mit `LockService`.
 - **Kein** Supabase/Firebase/Cloudflare. Hosting: GitHub Pages + Actions.
 - Live-Standort = **"last seen"** (kein Hintergrund-GPS, kein Traccar). Nur In-App-Sharing, opt-in, gedrosselt.
