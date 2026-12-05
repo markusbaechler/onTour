@@ -175,8 +175,8 @@ button.row:active { transform: scale(0.995); }
 .leaflet-container { background: var(--ink-2); font-family: var(--font-body); isolation: isolate; }
 /* Hoehenrelief ueber der Karte (Berge sichtbar, mehr Pop) */
 .hillshade { mix-blend-mode: overlay; }
-/* dunkle Basiskacheln etwas aufhellen, damit die Karte nicht zu duester wirkt */
-.map-bright { filter: brightness(1.35) saturate(1.2) contrast(1.05); }
+/* Basiskacheln (Esri Dark Gray) Richtung Cockpit-Dunkel abstimmen */
+.map-base { filter: brightness(.8) contrast(1.15); }
 /* Quellverweis dezent: klein, transparent, ohne Flagge/Leaflet-Branding */
 .leaflet-control-attribution {
   background: rgba(14, 13, 17, .5) !important;

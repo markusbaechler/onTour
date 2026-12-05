@@ -28,14 +28,17 @@ export default defineConfig({
       workbox: {
         // Web-Push-Handler in den generierten Service-Worker einbinden (public/push-sw.js)
         importScripts: ['push-sw.js'],
-        // OSM/CARTO-Kacheln offline cachen, damit die Karte unterwegs ohne Netz laedt
+        // Kartenkacheln (Esri: Basiskarte, Relief, Labels) offline cachen, damit die
+        // Karte unterwegs ohne Netz laedt. Neuer Cache-Name: der alte "map-tiles"
+        // enthielt CARTO-Kacheln, teils mit dem Wasserzeichen "API KEY REQUIRED".
         runtimeCaching: [
           {
-            urlPattern: /^https:\/\/[a-d]\.basemaps\.cartocdn\.com\/.*/i,
+            urlPattern: /^https:\/\/server\.arcgisonline\.com\/ArcGIS\/rest\/services\/.*/i,
             handler: 'CacheFirst',
             options: {
-              cacheName: 'map-tiles',
-              expiration: { maxEntries: 1000, maxAgeSeconds: 60 * 60 * 24 * 30 },
+              cacheName: 'map-tiles-esri',
+              expiration: { maxEntries: 3000, maxAgeSeconds: 60 * 60 * 24 * 30 },
+              cacheableResponse: { statuses: [200] },
             },
           },
         ],

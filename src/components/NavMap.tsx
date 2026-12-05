@@ -57,7 +57,7 @@ export function NavMap({ track, pos, heading, height = 300 }: Props) {
         </svg>
       </div>
 
-      <span className="mono" style={{ position: 'absolute', right: 8, bottom: 6, fontSize: 9, color: '#55545e', pointerEvents: 'none' }}>© OSM · CARTO · Esri</span>
+      <span className="mono" style={{ position: 'absolute', right: 8, bottom: 6, fontSize: 9, color: '#55545e', pointerEvents: 'none' }}>© Esri · OSM</span>
     </div>
   )
 }
